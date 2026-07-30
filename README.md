@@ -83,9 +83,9 @@ The Audio2Face-3D collection is distributed across several platforms. The collec
     <td align="left">Regression (v2.3) and diffusion (v3.0) pre-trained models for generating lip-sync.</td>
     <td align="left">Open Weights / onnx-trt</td>
     <td align="left">Nvidia Open Model</td>
-    <td align="center"><a href="https://huggingface.co/nvidia/Audio2Face-3D-v3.0">v3.0</a></br>
-    <a href="https://huggingface.co/nvidia/Audio2Face-3D-v2.3-Mark">Mark v2.3</a></br>
-    <a href="https://huggingface.co/nvidia/Audio2Face-3D-v2.3.1-Claire">Claire v2.3.1</a></br>
+    <td align="center"><a href="https://huggingface.co/nvidia/Audio2Face-3D-v3.0">v3.0</a><br>
+    <a href="https://huggingface.co/nvidia/Audio2Face-3D-v2.3-Mark">Mark v2.3</a><br>
+    <a href="https://huggingface.co/nvidia/Audio2Face-3D-v2.3.1-Claire">Claire v2.3.1</a><br>
     <a href="https://huggingface.co/nvidia/Audio2Face-3D-v2.3.1-James">James v2.3.1</a></td>
   </tr>
   <tr>
@@ -93,7 +93,7 @@ The Audio2Face-3D collection is distributed across several platforms. The collec
     <td align="left">Production (v2.2) and experimental (v3.0) models to infer emotional state from audio.</td>
     <td align="left">Open Weights / onnx-trt</td>
     <td align="left">Custom (use allowed with Audio2Face only)</td>
-    <td align="center"><a href="https://huggingface.co/nvidia/Audio2Emotion-v2.2">v2.2</a></br>
+    <td align="center"><a href="https://huggingface.co/nvidia/Audio2Emotion-v2.2">v2.2</a><br>
     <a href="https://huggingface.co/nvidia/Audio2Emotion-v3.0">v3.0</a></td>
   </tr>  
   <tr>
